@@ -541,3 +541,116 @@ footer .copyRight a {
     text-align: start;
   }
 }
+
+/* ---------- phone layout (added) ---------- */
+@media (max-width: 799px) {
+  #sec2 {
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 477px) {
+  h1 {
+    font-size: 32px;
+    line-height: 40px;
+  }
+  h2 {
+    font-size: 26px;
+    line-height: 32px;
+  }
+  .section-p1 {
+    padding: 22px 14px;
+  }
+  nav {
+    padding: 10px 14px;
+    gap: 6px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  nav a img {
+    width: 92px;
+  }
+  #navBar {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  #navBar li {
+    padding: 4px 7px;
+  }
+  #navBar li a {
+    font-size: 13px;
+  }
+  #navBar li a.active::after,
+  #navBar li a:hover::after {
+    left: 7px;
+  }
+  #sec2 {
+    box-sizing: border-box;
+    height: auto;
+    min-height: 340px;
+    padding: 36px 16px;
+    background-position: top 30% right 30%;
+  }
+  #sec2 h1,
+  #sec2 h2 {
+    font-size: 30px;
+    line-height: 36px;
+  }
+  #sec2 button {
+    width: 100%;
+    max-width: 280px;
+  }
+  #sec3 {
+    justify-content: center;
+    gap: 10px;
+  }
+  #sec3 .sec3Box {
+    width: 46%;
+    min-width: 0;
+    height: auto;
+    margin: 0;
+    padding: 14px 8px;
+    box-sizing: border-box;
+  }
+  #sec3 .sec3Box img {
+    max-width: 100%;
+    height: auto;
+  }
+  #rmOffers {
+    box-sizing: border-box;
+    height: auto;
+    padding: 34px 14px;
+  }
+  #rmOffers h4 {
+    font-size: 20px;
+  }
+  #rmOffers h2 {
+    font-size: 24px;
+  }
+  #sec4 .proContainer {
+    justify-content: center;
+  }
+  #sec4 .pro {
+    width: 100%;
+    min-width: 0;
+  }
+  #newsletter {
+    padding: 26px 14px;
+  }
+  #newsletter .form {
+    width: 100%;
+  }
+  footer {
+    padding: 22px 14px;
+  }
+  footer .copyRight {
+    text-align: center;
+  }
+}
+
+/* keep the desktop composition unchanged while removing the sideways scroll */
+@media (min-width: 800px) {
+  html {
+    overflow-x: hidden;
+  }
+}
