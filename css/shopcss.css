@@ -406,3 +406,104 @@ footer .copyRight {
 }
 
 /*media query*/
+
+/* ---------- phone layout (added) ---------- */
+@media (max-width: 799px) {
+  .sec2,
+  #sec3 {
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 477px) {
+  h1 {
+    font-size: 32px;
+    line-height: 40px;
+  }
+  h2 {
+    font-size: 26px;
+    line-height: 32px;
+  }
+  .section-p1 {
+    padding: 22px 14px;
+  }
+  nav {
+    padding: 10px 14px;
+    gap: 6px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  nav a img {
+    width: 92px;
+  }
+  #navBar {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  #navBar li {
+    padding: 4px 7px;
+  }
+  #navBar li a {
+    font-size: 13px;
+  }
+  #navBar li a.active::after,
+  #navBar li a:hover::after {
+    left: 7px;
+  }
+  .sec2 {
+    box-sizing: border-box;
+    height: auto;
+    min-height: 190px;
+    padding: 24px 14px;
+  }
+  #sec3 {
+    box-sizing: border-box;
+    height: auto;
+    min-height: 210px;
+    padding: 24px 14px;
+    background-size: cover;
+  }
+  #sec1 {
+    justify-content: center;
+    gap: 8px;
+  }
+  #sec1 .sec1Box,
+  #sec1 .sec1Boxi {
+    width: 45%;
+    margin: 6px 0;
+  }
+  #sec1 .sec1Box img,
+  #sec1 .sec1Boxi img {
+    max-width: 100%;
+    height: auto;
+  }
+  #sec2 .pro,
+  #sec4 .pro {
+    min-width: 0;
+    box-sizing: border-box;
+  }
+  #sec2 .pro {
+    width: 100%;
+  }
+  #sec4 .pro {
+    width: 22%;
+    padding: 8px;
+  }
+  #sec2 .proContainer,
+  #sec4 .proContainer {
+    justify-content: center;
+  }
+  footer {
+    padding: 22px 14px;
+  }
+  footer .copyRight {
+    text-align: center;
+  }
+}
+
+/* keep the desktop composition unchanged while removing the sideways scroll */
+@media (min-width: 800px) {
+  html {
+    overflow-x: hidden;
+  }
+}
